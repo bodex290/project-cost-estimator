@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "cost_estimator (streamlit)",
+      "runtimeExecutable": ".venv/bin/streamlit",
+      "runtimeArgs": ["run", "cost_estimator.py", "--server.port", "8501", "--server.headless", "true"],
+      "port": 8501,
+      "autoPort": false
+    }
+  ]
+}
